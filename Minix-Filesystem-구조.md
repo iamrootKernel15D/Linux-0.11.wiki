@@ -1,5 +1,4 @@
-파일시스템 버전은 1.0
-플로피디스크는 360KB를 기반으로 분석
+파일시스템 버전은 1.0. 360KB 플로피 디스크를 예제로 분석
 
 ![](https://t1.daumcdn.net/cfile/tistory/999BB7475B459EC423)
 ![](https://t1.daumcdn.net/cfile/tistory/99A93A4F5B459ED816)
