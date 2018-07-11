@@ -1,1 +1,1 @@
-Welcome to the Linux-0.11 wiki!
+우측의 사이드바에서 보실 내용을 클릭해주세요.
