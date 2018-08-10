@@ -142,9 +142,17 @@ Inode | 아이노드     | 0x0002
 Name  | 파일명       | 0x68, 0x65, 0x6c, 0x6c, 0x6f, 0x2e, 0x63 (hello.c) - 일반 파일
 ---------------------------------------------------------------------
 
-## 6) hello.c 파일 내용.
+## 6) File data (hello.c)
+> #include <stdio.h> <br>
+> <br>
+> int main()<br>
+> {<br>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;printf("Hello, world!\n");<br>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 0;<br>
+> }
 
--ref
+<br><br>
+참조<br>
 * 파일시스템 버전은 1.0. 360KB 플로피 디스크를 예제로 분석
 * 대부분의 내용은 아래 URL의 내용을 번역한것입니다.
 https://translate.google.com/translate?depth=1&hl=ko&prev=search&rurl=translate.google.com&sl=zh-CN&sp=nmt4&u=https://www.zybuluo.com/harpsword/note/207478&xid=17259,15700023,15700124,15700149,15700168,15700173,15700186,15700191,15700201
