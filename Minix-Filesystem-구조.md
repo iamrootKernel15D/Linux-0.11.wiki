@@ -1,4 +1,3 @@
-# Minix Filesystem 1.0의 개괄적인 구조
 ![](https://t1.daumcdn.net/cfile/tistory/99F25D4A5B6D644D07)
 
 ---------------------------------------------
